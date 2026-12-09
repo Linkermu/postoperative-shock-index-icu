@@ -1,0 +1,12 @@
+# Local data, outputs, and logs (never commit patient data)
+data/
+results/
+logs/
+figures/
+*.csv
+*.csv.gz
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+.DS_Store
